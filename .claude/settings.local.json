@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(mkdir -p web)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(npm run:*)",
+      "Bash(python3 -m venv venv)",
+      "Bash(source venv/bin/activate)",
+      "Bash(pip install:*)",
+      "Bash(curl:*)",
+      "Bash(TOKEN=\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0NDg2YjhhMi05MTAwLTQ1ZmMtYTQzZC02MTQ2NDhjZDQ3ZGMiLCJleHAiOjE3NzQ3NTgwNTl9.llYUZCfNTQ-hFU2DYJ63na1mLJ8tmHb7BKSCVLeDgq0\")"
+    ]
+  }
+}
